@@ -23,3 +23,14 @@ I’m building a Thai desktop for older computers, inspired by Linux TLE. My goa
 🐧 **Linux Mint** · ปรับหน้าจอและแป้นพิมพ์ให้ใช้ภาษาไทยได้สะดวก  
 ⌨️ **Bash** · รวมขั้นตอนตั้งค่าไว้ในสคริปต์เดียว  
 🌿 **Git & GitHub** · เก็บประวัติการแก้ไขและเรียนรู้จากข้อเสนอแนะ
+
+
+## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
+
+### Suflyor · Android
+
+[**PR #174 · Add Thai (th) interface translation**](https://github.com/olerast67/voice-teleprompter-android/pull/174) · **Merged**
+
+ผมแปลข้อความในแอปช่วยอ่านสคริปต์ Suflyor เป็นภาษาไทย 387 รายการ และเพิ่มภาษาไทยในเมนูเลือกภาษาของแอป นี่คือ Pull Request แรกของผมที่ได้รับการรวมเข้าโครงการโอเพนซอร์ส
+
+My first merged pull request brought Thai to Suflyor, an Android teleprompter. I translated 387 interface strings and plural resources and added Thai to the app’s language settings.
