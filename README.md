@@ -66,3 +66,5 @@ Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Technically a
 แปลหน้าแนะนำและคู่มือเริ่มต้นใช้งานเป็นภาษาไทย พร้อมลงทะเบียนไฟล์สำหรับ tracking, brand, CI และ tests ตามรีวิวของผู้ดูแลโครงการแล้ว
 
 Translated the project README into Thai and wired up tracking, brand sync, CI filters, and tests following maintainer review.
+
+- **[craft-i18n](https://github.com/storytold/craft-i18n)** — Translated 162 remaining English strings in `locales/th/pdfcraft.tsv` (Thai clean-room localization & native review) · [PR #869](https://github.com/storytold/craft-i18n/pull/869) *(Open)*
