@@ -34,3 +34,35 @@ I’m building a Thai desktop for older computers, inspired by Linux TLE. My goa
 ผมแปลข้อความในแอปช่วยอ่านสคริปต์ Suflyor เป็นภาษาไทย 387 รายการ และเพิ่มภาษาไทยในเมนูเลือกภาษาของแอป นี่คือ Pull Request แรกของผมที่ได้รับการรวมเข้าโครงการโอเพนซอร์ส
 
 My first merged pull request brought Thai to Suflyor, an Android teleprompter. I translated 387 interface strings and plural resources and added Thai to the app’s language settings.
+
+### cielo-weather-card · Home Assistant
+
+[PR #17 · Add Thai (th) translation](https://github.com/fabioscarparo/cielo-weather-card/pull/17) · Merged
+
+เพิ่มคำแปลภาษาไทยให้กับการ์ดพยากรณ์อากาศ 3 มิติสำหรับ Home Assistant
+
+Added Thai localization to this WebGL weather card for Home Assistant.
+
+### ExhaustiveUI · Angular
+
+[PR #117 · fix(locale): native review of the Thai (th) translation](https://github.com/e-xiste/exhaustive-ui/pull/117) · Open
+
+ตรวจคำแปลภาษาไทยโดยเจ้าของภาษาครบ 1,460 ข้อความ (ปรับแก้ 106 ข้อความให้เป็นธรรมชาติมากขึ้น)
+
+Native Thai speaker review of all 1,460 UI strings, refining 106 entries for natural phrasing.
+
+### fluxcast · Linux
+
+[PR #236 · Add Thai (th) translation](https://github.com/IlyaP358/fluxcast/pull/236) · Open
+
+แปลหน้าตาแอปสตรีมหน้าจอ Linux ไปยัง Smart TV เป็นภาษาไทยครบ 88 ข้อความ ผ่านการตรวจด้านเทคนิคแล้วและรอเจ้าของโครงการ merge
+
+Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Technically approved and awaiting maintainer merge.
+
+### OpenTV · AI Video
+
+[PR #668 · docs(i18n): add Thai translation (README.th.md)](https://github.com/nexu-io/opentv/pull/668) · Open
+
+แปลหน้าแนะนำและคู่มือเริ่มต้นใช้งานเป็นภาษาไทย พร้อมลงทะเบียนไฟล์สำหรับ tracking, brand, CI และ tests ตามรีวิวของผู้ดูแลโครงการแล้ว
+
+Translated the project README into Thai and wired up tracking, brand sync, CI filters, and tests following maintainer review.
