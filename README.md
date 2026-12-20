@@ -67,4 +67,10 @@ Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Technically a
 
 Translated the project README into Thai and wired up tracking, brand sync, CI filters, and tests following maintainer review.
 
-- **[craft-i18n](https://github.com/storytold/craft-i18n)** — Translated 162 remaining English strings in `locales/th/pdfcraft.tsv` (Thai clean-room localization & native review) · [PR #869](https://github.com/storytold/craft-i18n/pull/869) *(Open)*
+### craft-i18n · PdfCraft
+
+[PR #869 · Translate 162 remaining English strings in locales/th/pdfcraft.tsv](https://github.com/storytold/craft-i18n/pull/869) · Open
+
+แปลข้อความภาษาอังกฤษที่ยังเหลืออยู่ 162 ข้อความในไฟล์แปลภาษาไทยของ PdfCraft (ชุดแอป ArtCraft) ด้วยหลัก clean-room และตรวจสำนวนโดยเจ้าของภาษา
+
+Translated 162 remaining English interface strings in `locales/th/pdfcraft.tsv` for the ArtCraft suite using clean-room localization and native Thai review.
