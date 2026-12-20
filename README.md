@@ -4,7 +4,7 @@
 
 **ส่งจดหมายตอนกลางวัน · พัฒนา Linux ภาษาไทยตอนกลางคืน**
 
-Mail by day · Thai Linux by night
+Postman by day · Thai Linux by night
 
 </div>
 
