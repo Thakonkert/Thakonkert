@@ -45,7 +45,7 @@ Added Thai localization to this WebGL weather card for Home Assistant.
 
 ### ExhaustiveUI · Angular
 
-[PR #117 · fix(locale): native review of the Thai (th) translation](https://github.com/e-xiste/exhaustive-ui/pull/117) · Open
+[PR #117 · fix(locale): native review of the Thai (th) translation](https://github.com/e-xiste/exhaustive-ui/pull/117) · Merged
 
 ตรวจคำแปลภาษาไทยโดยเจ้าของภาษาครบ 1,460 ข้อความ (ปรับแก้ 106 ข้อความให้เป็นธรรมชาติมากขึ้น)
 
@@ -61,7 +61,7 @@ Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Technically a
 
 ### OpenTV · AI Video
 
-[PR #668 · docs(i18n): add Thai translation (README.th.md)](https://github.com/nexu-io/opentv/pull/668) · Open
+[PR #668 · docs(i18n): add Thai translation (README.th.md)](https://github.com/nexu-io/opentv/pull/668) · Merged
 
 แปลหน้าแนะนำและคู่มือเริ่มต้นใช้งานเป็นภาษาไทย พร้อมลงทะเบียนไฟล์สำหรับ tracking, brand, CI และ tests ตามรีวิวของผู้ดูแลโครงการแล้ว
 
@@ -74,3 +74,11 @@ Translated the project README into Thai and wired up tracking, brand sync, CI fi
 แปลข้อความภาษาอังกฤษที่ยังเหลืออยู่ 162 ข้อความในไฟล์แปลภาษาไทยของ PdfCraft (ชุดแอป ArtCraft) ด้วยหลัก clean-room และตรวจสำนวนโดยเจ้าของภาษา
 
 Translated 162 remaining English interface strings in `locales/th/pdfcraft.tsv` for the ArtCraft suite using clean-room localization and native Thai review.
+
+### craft-i18n · PhotoCraft
+
+[PR #896 · th/photocraft: translate 39 remaining English strings](https://github.com/storytold/craft-i18n/pull/896) · Open
+
+แปลข้อความภาษาอังกฤษที่ยังเหลืออยู่ 39 ข้อความใน PhotoCraft โดยคง placeholder และรูปแบบไฟล์เดิม พร้อมผ่านการทดสอบ 55/55
+
+Translated 39 remaining English interface strings in `locales/th/photocraft.tsv`, preserving placeholders and formatting. All 55 localization tests passed.
