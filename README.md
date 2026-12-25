@@ -82,3 +82,11 @@ Translated 162 remaining English interface strings in `locales/th/pdfcraft.tsv` 
 แปลข้อความภาษาอังกฤษที่ยังเหลืออยู่ 39 ข้อความใน PhotoCraft โดยคง placeholder และรูปแบบไฟล์เดิม พร้อมผ่านการทดสอบ 55/55
 
 Translated 39 remaining English interface strings in `locales/th/photocraft.tsv`, preserving placeholders and formatting. All 55 localization tests passed.
+
+### RPGReactor · Game editor
+
+[PR #156 · i18n(th): refine Thai tileset editor translations](https://github.com/Psychronic-Games/RPGReactor/pull/156) · Merged
+
+ตรวจและปรับคำแปลภาษาไทยในตัวแก้ไขแผ่นภาพสำหรับสร้างแผนที่ 14 จุด เพื่อให้คำอธิบายการเดินผ่านและวัตถุ 3 มิติเข้าใจง่ายขึ้น
+
+Refined 14 Thai strings in the tileset editor, clarifying movement settings and 3D-object descriptions.
