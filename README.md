@@ -53,11 +53,11 @@ Native Thai speaker review of all 1,460 UI strings, refining 106 entries for nat
 
 ### fluxcast · Linux
 
-[PR #236 · Add Thai (th) translation](https://github.com/IlyaP358/fluxcast/pull/236) · Open
+[PR #236 · Add Thai (th) translation](https://github.com/IlyaP358/fluxcast/pull/236) · Merged
 
-แปลหน้าตาแอปสตรีมหน้าจอ Linux ไปยัง Smart TV เป็นภาษาไทยครบ 88 ข้อความ ผ่านการตรวจด้านเทคนิคแล้วและรอเจ้าของโครงการ merge
+แปลหน้าตาแอปสตรีมหน้าจอ Linux ไปยัง Smart TV เป็นภาษาไทยครบ 88 ข้อความ ผ่านการตรวจด้านเทคนิคและชุดทดสอบ 446 รายการ และ merge เข้า `dev` แล้ว
 
-Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Technically approved and awaiting maintainer merge.
+Added 88 Thai UI strings for this Linux-to-Smart-TV streaming app. Passed technical review and 446 tests, and merged into `dev`.
 
 ### OpenTV · AI Video
 
@@ -82,3 +82,19 @@ Translated 162 remaining English interface strings in `locales/th/pdfcraft.tsv` 
 แปลข้อความภาษาอังกฤษที่ยังเหลืออยู่ 39 ข้อความใน PhotoCraft โดยคง placeholder และรูปแบบไฟล์เดิม พร้อมผ่านการทดสอบ 55/55
 
 Translated 39 remaining English interface strings in `locales/th/photocraft.tsv`, preserving placeholders and formatting. All 55 localization tests passed.
+
+### RPGReactor · Game editor
+
+[PR #156 · i18n(th): refine Thai tileset editor translations](https://github.com/Psychronic-Games/RPGReactor/pull/156) · Merged
+
+ตรวจและปรับคำแปลภาษาไทยในตัวแก้ไขแผ่นภาพสำหรับสร้างแผนที่ 14 จุด เพื่อให้คำอธิบายการเดินผ่านและวัตถุ 3 มิติเข้าใจง่ายขึ้น
+
+Refined 14 Thai strings in the tileset editor, clarifying movement settings and 3D-object descriptions.
+
+### Girru · AI Bot
+
+[PR #526 · i18n(th): add Thai setup translations](https://github.com/Dpro-at/Girru/pull/526) · Merged
+
+เพิ่มภาษาไทย (สถานะ draft) และแปลหน้าตั้งค่าเริ่มต้น 78 คีย์ พร้อมเพิ่มภาษาไทยในตัวเลือกภาษาของแอป iOS
+
+Added Thai as a draft language with 78 setup screen keys and registered Thai in the iOS language picker.
