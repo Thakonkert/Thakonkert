@@ -25,6 +25,18 @@ I’m building a Thai desktop for older computers, inspired by Linux TLE. My goa
 🌿 **Git & GitHub** · เก็บประวัติการแก้ไขและเรียนรู้จากข้อเสนอแนะ
 
 
+## 🎮 แนวคิดการออกแบบเกม · Game Design Philosophy
+
+ผมสนใจการออกแบบระบบเกมจาก Pain Points ที่พบระหว่างเล่นเกม โดยนำมาคิดใหม่ให้ผู้เล่นมีทางเลือกและสนุกกับการเรียนรู้ด้วยตัวเอง ปัจจุบันกำลังพัฒนาเกมจำลองชีวิตและทำสวนที่มีกลิ่นอายวัฒนธรรมไทย โดยใช้หลักการออกแบบดังนี้
+
+- **Challenge without softlocks** · เกมมีความท้าทาย แต่ผู้เล่นต้องมีทางฟื้นตัวจากความผิดพลาด เช่น มีช่องทางหาเงินใหม่แม้สูญเสียทุนหรืออุปกรณ์
+- **Freedom of choice** · ผู้เล่นเลือกวิถีการเล่นของตัวเองได้โดยไม่ถูกบังคับให้เล่นทุกระบบ
+- **Discovery through exploration** · ผู้เล่นค่อย ๆ ค้นพบโลกและบันทึกสิ่งที่ค้นพบด้วยตัวเอง แทนการเปิดเผยข้อมูลทั้งหมดตั้งแต่เริ่มเกม
+
+I approach game systems design by identifying player pain points and turning them into better gameplay choices. I’m currently developing a Thai-inspired farming and life simulation game guided by three principles: meaningful challenges with recovery paths, freedom to choose how to play, and discovery earned through exploration.
+
+I use AI-assisted development to help implement and test systems, while defining the game vision, design decisions, and player experience myself.
+
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
 **9 merged localization PRs across 7 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 9 PR ใน 7 โครงการ
