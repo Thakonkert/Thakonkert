@@ -27,6 +27,8 @@ I’m building a Thai desktop for older computers, inspired by Linux TLE. My goa
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
+**9 merged localization PRs across 7 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 9 PR ใน 7 โครงการ
+
 ### Suflyor · Android
 
 [**PR #174 · Add Thai (th) interface translation**](https://github.com/olerast67/voice-teleprompter-android/pull/174) · **Merged**
@@ -93,8 +95,20 @@ Refined 14 Thai strings in the tileset editor, clarifying movement settings and 
 
 ### Girru · AI Bot
 
-[PR #526 · i18n(th): add Thai setup translations](https://github.com/Dpro-at/Girru/pull/526) · Merged
+[PR #526 · i18n(th): add Thai setup translations](https://github.com/Dpro-at/Girru/pull/526) · Merged  
+[PR #555 · i18n(th): add Thai translation for sign-in screen](https://github.com/Dpro-at/Girru/pull/555) · Merged  
+[PR #573 · i18n(th): add Thai translation for shared UI labels](https://github.com/Dpro-at/Girru/pull/573) · Merged
 
-เพิ่มภาษาไทย (สถานะ draft) และแปลหน้าตั้งค่าเริ่มต้น 78 คีย์ พร้อมเพิ่มภาษาไทยในตัวเลือกภาษาของแอป iOS
+เพิ่มภาษาไทย (สถานะ draft) ในตัวเลือกภาษาของแอป iOS และแปล UI รวม 219 คีย์ ครอบคลุมหน้าตั้งค่า (78) หน้าเข้าสู่ระบบ (119) และข้อความ UI ส่วนกลาง (22) พร้อมตรวจสอบความสอดคล้องของคำแปล คีย์ และ placeholder
 
-Added Thai as a draft language with 78 setup screen keys and registered Thai in the iOS language picker.
+Added Thai as a draft language in the iOS language picker and localized 219 UI keys across setup (78), sign-in (119), and shared UI labels (22). Checked terminology consistency, key parity, and placeholder integrity.
+
+---
+
+## 💜 สนับสนุนงานโอเพนซอร์ส · Support my work
+
+ผมช่วยแปลและตรวจภาษาไทยให้โครงการโอเพนซอร์สโดยสมัครใจ หากอยากสนับสนุน เป้าหมายแรกของผมคือ $100 เพื่ออัปเกรดการ์ดจอสำหรับพัฒนาและทดสอบซอฟต์แวร์ต่อไปครับ
+
+I volunteer my time to make open-source software more accessible to Thai users. My first sponsorship goal is $100 towards a GPU upgrade for continued software development and testing. Support is entirely optional.
+
+[❤️ Support me on GitHub Sponsors](https://github.com/sponsors/Thakonkert)
