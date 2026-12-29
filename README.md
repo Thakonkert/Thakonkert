@@ -39,7 +39,7 @@ I use AI-assisted development to help implement and test systems, while defining
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**9 merged localization PRs across 7 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 9 PR ใน 7 โครงการ
+**15 merged localization PRs across 13 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 15 PR ใน 13 โครงการ
 
 ### Suflyor · Android
 
@@ -114,6 +114,55 @@ Refined 14 Thai strings in the tileset editor, clarifying movement settings and 
 เพิ่มภาษาไทย (สถานะ draft) ในตัวเลือกภาษาของแอป iOS และแปล UI รวม 219 คีย์ ครอบคลุมหน้าตั้งค่า (78) หน้าเข้าสู่ระบบ (119) และข้อความ UI ส่วนกลาง (22) พร้อมตรวจสอบความสอดคล้องของคำแปล คีย์ และ placeholder
 
 Added Thai as a draft language in the iOS language picker and localized 219 UI keys across setup (78), sign-in (119), and shared UI labels (22). Checked terminology consistency, key parity, and placeholder integrity.
+
+### PocketNT · Android
+
+[PR #426 · Thai UI wording review](https://github.com/everettjf/PocketNT/pull/426) · Merged
+
+ตรวจคำแปล UI ภาษาไทย 274 ข้อความ เกลาสำนวนและตรวจความถูกต้องของ Android string resources ด้วย AAPT2 สำหรับรุ่น 0.2.11
+
+Reviewed 274 Thai UI strings, refined terminology and validated Android string resources with AAPT2 for the 0.2.11 release.
+
+### puwdesk · Remote desktop
+
+[PR #10 · i18n(th): refine Thai app and installer translations](https://github.com/erikpuw/puwdesk/pull/10) · Merged
+
+ตรวจข้อความภาษาไทย 92 รายการในแอปและตัวติดตั้ง ปรับปรุง 17 ข้อความ โดยคง placeholder และภาษาอื่นไว้ตามเดิม รวมอยู่ใน v1.0.7
+
+Reviewed 92 Thai app and installer strings and refined 17 entries while preserving placeholders and other languages. Included in v1.0.7.
+
+### Free Game Claimer · Browser extension
+
+[PR #562 · i18n(th): refine Thai translations for v4.4.0](https://github.com/spin311/epic-free-games-claim/pull/562) · Merged
+
+ตรวจข้อความภาษาไทยใหม่และที่เปลี่ยนแปลง 39 รายการสำหรับ v4.4.0 ปรับ 25 ข้อความ พร้อมตรวจ TypeScript และชุดทดสอบ 3,244 รายการก่อนส่ง PR
+
+Reviewed 39 new and changed Thai strings for v4.4.0 and refined 25 entries. TypeScript compilation and 3,244 tests passed before submission.
+
+### Oops Wrong Layout · Keyboard layout converter
+
+[PR #77 · i18n(th): refine Thai interface wording and terminology](https://github.com/UNKNOWN-X0/Oops-Wrong-Layout/pull/77) · Merged
+
+ตรวจคำแปลภาษาไทย 103 ข้อความและชื่อผังแป้นพิมพ์ 15 รายการ ปรับศัพท์ให้แยกผังแป้นพิมพ์ออกจากผังปุ่มอย่างชัดเจน ผู้ดูแลยืนยันว่าทดสอบผ่านทั้ง Chromium และ WebKit
+
+Reviewed 103 Thai interface strings and 15 keyboard-layout names, clarified layout-versus-key-map terminology, and refined wording based on maintainer feedback. The maintainer confirmed Chromium and WebKit tests passed.
+
+### CustomBossChallenge · Bloons TD 6 mod
+
+[PR #543 · i18n(th): refine Thai localization and sync help text](https://github.com/pedersebastian/CustomBossChallenge/pull/543) · Merged
+
+ตรวจคำแปลไทย 222 คีย์ ปรับข้อความ UI, Help และ Advanced Mode ให้สอดคล้องกับศัพท์ในเกม หลังรีวิวผู้ดูแลได้ช่วยย่อข้อความ 2 จุดให้เหมาะกับจอ 4:3 และ 16:10
+
+Reviewed 222 Thai localization keys, refined interface and help text, and aligned terminology with the game following maintainer feedback. The maintainer shortened two strings to fit 4:3 and 16:10 displays.
+
+### HomeHub · Household organizer
+
+[PR #118 · Add partial Thai localization for Home dashboard](https://github.com/surajverma/homehub/pull/118) · Merged
+
+เพิ่มคำแปลไทยบางส่วน 193 ข้อความสำหรับ Home dashboard และเมนูนำทางร่วม โดยคงภาษาอังกฤษเป็น fallback สำหรับส่วนที่ยังไม่แปล ชุดทดสอบผ่าน 1,017 รายการ (ข้าม 8 รายการ)
+
+Added 193 Thai translations for the Home dashboard and shared navigation, retaining English fallback for untranslated strings. The test suite recorded 1,017 passes and 8 skips.
+
 
 ---
 
