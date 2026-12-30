@@ -52,7 +52,15 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**18 merged localization PRs across 16 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 18 PR ใน 16 โครงการ
+**19 merged localization PRs across 17 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 19 PR ใน 17 โครงการ
+
+### ⭐ Featured · Sameword | Human-led Linguistic QA
+
+[PR #46 · Native Thai review and distinct consonant example](https://github.com/n3k4a-Edu/sameword/pull/46) · **Merged**
+
+ผมตรวจตัวอย่างการค้นหาภาษาไทยด้วยประสบการณ์การใช้ภาษาจริง และเสนอกรณีที่พบในการพิมพ์ `นำ้` แทน `น้ำ` รวมถึง `รับ` กับ `ลับ` ซึ่งเป็นคนละคำ ผู้ดูแลยืนยันว่าตัวอย่างนี้มีประโยชน์และเตรียมแก้การค้นหา `นำ้` ในเวอร์ชันถัดไป ส่วน `ไปใหม` เป็นการสะกดผิดที่ไม่ควรจับคู่โดยอัตโนมัติในขอบเขตของไลบรารีนี้ ผ่านชุดทดสอบ 188/188 โดย AI ช่วยจัดรูปแบบและทดสอบ ส่วนตัวอย่างและการตัดสินความหมายมาจากผม
+
+I contributed native Thai linguistic judgment and real typing examples, distinguishing `รับ` (receive) from `ลับ` (secret), and identifying the common reversed-mark input `นำ้` for `น้ำ`. The maintainer accepted the findings and reported a search fix planned for the next version. Context-dependent spelling errors such as `ไปใหม` remain out of scope. All 188 tests passed; AI assisted formatting and testing, while the examples and linguistic judgments were mine. [Maintainer feedback](https://github.com/n3k4a-Edu/sameword/pull/46#issuecomment-8219587686)
 
 ### Suflyor · Android
 
