@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**20 merged localization PRs across 18 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 20 PR ใน 18 โครงการ
+**21 merged localization PRs across 19 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 21 PR ใน 19 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -237,6 +237,14 @@ Added 81 Thai catalog strings across 18 categories, 3 collections, and 7 starter
 เพิ่มคู่มือ README, Configuration, Examples และ FAQ ภาษาไทย พร้อมลิงก์ภาษาไทยในเมนูเลือกภาษาที่มีอยู่ 76 จุด โดยรักษาคำสั่ง ตัวอย่างโค้ด และลิงก์เดิม ชุดทดสอบผ่าน 661 รายการ ข้าม 4 รายการ ผู้ดูแลยืนยันว่าภาษาไทยเป็นภาษาที่ 19 ของโครงการ
 
 Added Thai README, configuration, examples and FAQ pages, plus Thai links in 76 existing language-navigation rows. Preserved commands, code examples and links. Offline tests: 661 passed, 4 skipped. The maintainer confirmed Thai as the 19th supported language. AI-assisted localization and QA.
+
+### OpenCode Telegram Bot · AI coding assistant
+
+[PR #341 · feat(i18n): add Thai localization](https://github.com/grinev/opencode-telegram-bot/pull/341) · **Merged**
+
+เพิ่มภาษาไทยใน Telegram Bot และ CLI ครบ 727 คีย์ แปล 704 ข้อความ คงค่าเทคนิคและรูปแบบเดิม 23 รายการ ตรวจ placeholder และชุดทดสอบผ่าน 4,102 รายการ (ข้าม 29) โดยใช้ AI ช่วยร่างและทดสอบ ยังไม่ได้ทดสอบ UI ของ Telegram Bot จริง
+
+Added Thai support across all 727 localization keys, translating 704 and intentionally preserving 23 technical or formatting values. Build, lint, typecheck and automated tests passed (4,102 passed, 29 skipped). AI-assisted localization and QA; live Telegram UI was not tested.
 
 ---
 
