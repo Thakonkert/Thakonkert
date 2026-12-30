@@ -37,6 +37,19 @@ I approach game systems design by identifying player pain points and turning the
 
 I use AI-assisted development to help implement and test systems, while defining the game vision, design decisions, and player experience myself.
 
+## 🌐 การทำงานกับชุมชน · Community collaboration
+
+### CNCF Cloud Native Glossary · Thai Localization
+
+**Volunteer Contributor · ผู้ร่วมแปลภาษาไทยโดยสมัครใจ**
+
+ผมเริ่มร่วมงานกับทีมแปลภาษาไทยของ CNCF Cloud Native Glossary เพื่อทำให้แนวคิดเกี่ยวกับ Cloud Native เข้าใจง่ายขึ้นสำหรับผู้อ่านชาวไทย ทั้งสายเทคนิคและคนทั่วไป โดยเน้นความชัดเจนของภาษาและทำงานร่วมกับผู้เชี่ยวชาญด้านเทคนิคในการตรวจสอบความหมายและคำศัพท์
+
+I contribute to the Thai localization of the CNCF Cloud Native Glossary as a volunteer, making foundational cloud native concepts accessible to Thai readers. I focus on natural, clear language and collaborate with technical reviewers on terminology and accuracy.
+
+- [Thai localization tracking · Issue #3705](https://github.com/cncf/glossary/issues/3705) · Assigned: Cloud Computing
+- [PR #3813 · Cloud Computing (Thai)](https://github.com/cncf/glossary/pull/3813) · Submitted to `dev-th`, awaiting review
+
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
 **16 merged localization PRs across 14 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 16 PR ใน 14 โครงการ
