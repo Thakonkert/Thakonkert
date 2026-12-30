@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**16 merged localization PRs across 14 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 16 PR ใน 14 โครงการ
+**18 merged localization PRs across 16 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 18 PR ใน 16 โครงการ
 
 ### Suflyor · Android
 
@@ -185,6 +185,22 @@ Added 193 Thai translations for the Home dashboard and shared navigation, retain
 เพิ่มคู่มือเริ่มต้นใช้งาน fpdf2 ภาษาไทย ครอบคลุม 7 บท โดยคงตัวอย่างโค้ดและลิงก์เดิม ทดสอบสคริปต์ตัวอย่าง 7 รายการผ่าน และได้รับเครดิต Contributor ด้าน Translation จากผู้ดูแลโครงการ
 
 Translated the fpdf2 tutorial into Thai across seven sections, preserving code examples and links. All seven example scripts ran successfully, and the project officially added my name as a translation contributor. AI-assisted localization and testing.
+
+### Muni · Rust research prototype
+
+[PR #35 · Add Thai README (ไทย)](https://github.com/muniworld/muni/pull/35) · Merged
+
+เพิ่มคู่มือแนะนำ Muni ภาษาไทยพร้อมลิงก์สลับภาษา โดยรักษาข้อสมมติการพิสูจน์และคำเตือนของโครงการวิจัยเดิม ทดสอบ Rust ผ่าน 81 รายการ (ข้าม 1) และ Clippy ผ่าน
+
+Added a Thai README and language navigation, preserving the project’s proof assumptions and experimental safety warning. Rust tests recorded 81 passes and 1 ignored; Clippy passed.
+
+### Altair Catalog · Windows app catalog
+
+[PR #46 · i18n(th-TH): add Thai catalog taxonomy translations](https://github.com/dcryptoniun/altair-catalog/pull/46) · Merged
+
+เพิ่มภาษาไทย 81 ข้อความ ครอบคลุม 18 หมวดหมู่ 3 คอลเลกชัน และ 7 ชุดแอปเริ่มต้น ตรวจ SQLite และชุดทดสอบ 8/8 ผ่าน พร้อมได้รับระดับ Stargazer และตรา Catalog จากโครงการ
+
+Added 81 Thai catalog strings across 18 categories, 3 collections, and 7 starter packs. Catalog integrity checks and 8/8 tests passed. Earned Altair’s Stargazer rank and Catalog stamp.
 
 ---
 
