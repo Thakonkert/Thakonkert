@@ -62,6 +62,16 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 I contributed native Thai linguistic judgment and real typing examples, distinguishing `รับ` (receive) from `ลับ` (secret), and identifying the common reversed-mark input `นำ้` for `น้ำ`. The maintainer accepted the findings and reported a search fix planned for the next version. Context-dependent spelling errors such as `ไปใหม` remain out of scope. All 188 tests passed; AI assisted formatting and testing, while the examples and linguistic judgments were mine. [Maintainer feedback](https://github.com/n3k4a-Edu/sameword/pull/46#issuecomment-8219587686)
 
+### Easydict · macOS translation app (native Thai review / co-author)
+
+[PR #1514 · Initial Thai interface translations](https://github.com/tisfeng/Easydict/pull/1514) · **Merged · Co-contributor**
+
+เสนอให้เพิ่มภาษาไทยและตรวจสำนวนจากฉบับร่างที่ผู้ดูแลจัดทำด้วย AI ข้อเสนอแก้ไขภาษาไทยทั้ง 31 จุดได้รับการยอมรับ และมีชื่อเป็นผู้ร่วมเขียนใน commit ที่รวมเข้าโครงการ ผู้ดูแลนำภาษาไทยไปรวมใน PR แล้วเพื่อเผยแพร่ในรุ่นถัดไป
+
+Proposed Thai support and reviewed the maintainer’s AI-assisted initial localization. All 31 proofreading suggestions were accepted, with co-author credit in the merged commit. Thai support is planned for the next release. [Maintainer announcement](https://github.com/tisfeng/Easydict/issues/229#issuecomment-8220216668) · [Co-authored merge commit](https://github.com/tisfeng/Easydict/commit/f67d52c957e977efc0366a5c4488efa660e9911f)
+
+*Reviewer/co-author contribution, separate from the authored PR count above.*
+
 ### Suflyor · Android
 
 [**PR #174 · Add Thai (th) interface translation**](https://github.com/olerast67/voice-teleprompter-android/pull/174) · **Merged**
