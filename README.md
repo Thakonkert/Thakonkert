@@ -39,7 +39,7 @@ I use AI-assisted development to help implement and test systems, while defining
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**15 merged localization PRs across 13 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 15 PR ใน 13 โครงการ
+**16 merged localization PRs across 14 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 16 PR ใน 14 โครงการ
 
 ### Suflyor · Android
 
@@ -163,6 +163,15 @@ Reviewed 222 Thai localization keys, refined interface and help text, and aligne
 
 Added 193 Thai translations for the Home dashboard and shared navigation, retaining English fallback for untranslated strings. The test suite recorded 1,017 passes and 8 skips.
 
+
+### fpdf2 · Python PDF library
+
+[PR #2427 · Add Thai translation of the tutorial (ไทย)](https://github.com/py-pdf/fpdf2/pull/2427) · Merged  
+[Contributor credit · PR #2445](https://github.com/py-pdf/fpdf2/pull/2445) · Merged
+
+เพิ่มคู่มือเริ่มต้นใช้งาน fpdf2 ภาษาไทย ครอบคลุม 7 บท โดยคงตัวอย่างโค้ดและลิงก์เดิม ทดสอบสคริปต์ตัวอย่าง 7 รายการผ่าน และได้รับเครดิต Contributor ด้าน Translation จากผู้ดูแลโครงการ
+
+Translated the fpdf2 tutorial into Thai across seven sections, preserving code examples and links. All seven example scripts ran successfully, and the project officially added my name as a translation contributor. AI-assisted localization and testing.
 
 ---
 
