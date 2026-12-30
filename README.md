@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**19 merged localization PRs across 17 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 19 PR ใน 17 โครงการ
+**20 merged localization PRs across 18 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 20 PR ใน 18 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -219,6 +219,14 @@ Added a Thai README and language navigation, preserving the project’s proof as
 เพิ่มภาษาไทย 81 ข้อความ ครอบคลุม 18 หมวดหมู่ 3 คอลเลกชัน และ 7 ชุดแอปเริ่มต้น ตรวจ SQLite และชุดทดสอบ 8/8 ผ่าน พร้อมได้รับระดับ Stargazer และตรา Catalog จากโครงการ
 
 Added 81 Thai catalog strings across 18 categories, 3 collections, and 7 starter packs. Catalog integrity checks and 8/8 tests passed. Earned Altair’s Stargazer rank and Catalog stamp.
+
+### mobile-agent-testers · Mobile testing agents
+
+[PR #176 · Thai documentation](https://github.com/pierridotite/mobile-agent-testers/pull/176) · **Merged**
+
+เพิ่มคู่มือ README, Configuration, Examples และ FAQ ภาษาไทย พร้อมลิงก์ภาษาไทยในเมนูเลือกภาษาที่มีอยู่ 76 จุด โดยรักษาคำสั่ง ตัวอย่างโค้ด และลิงก์เดิม ชุดทดสอบผ่าน 661 รายการ ข้าม 4 รายการ ผู้ดูแลยืนยันว่าภาษาไทยเป็นภาษาที่ 19 ของโครงการ
+
+Added Thai README, configuration, examples and FAQ pages, plus Thai links in 76 existing language-navigation rows. Preserved commands, code examples and links. Offline tests: 661 passed, 4 skipped. The maintainer confirmed Thai as the 19th supported language. AI-assisted localization and QA.
 
 ---
 
