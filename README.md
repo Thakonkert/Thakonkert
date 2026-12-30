@@ -72,6 +72,16 @@ Proposed Thai support and reviewed the maintainer’s AI-assisted initial locali
 
 *Reviewer/co-author contribution, separate from the authored PR count above.*
 
+### Rusty Explorer · File manager (native Thai review / co-author)
+
+[Issue #3 · Thai localization review](https://github.com/Vatthanachai/rusty-explorer/issues/3#issuecomment-8156829477) · **Merged · Released in v1.3.1 · Co-contributor**
+
+ตรวจข้อความภาษาไทย 238 รายการด้วยกระบวนการ AI-assisted review และการตรวจศัพท์ภาษาไทย ผู้ดูแลนำข้อเสนอไปใช้ 51 จาก 64 จุด พร้อมระบุชื่อผู้ร่วมเขียนใน commit และให้เครดิตในบันทึกการเผยแพร่ v1.3.1
+
+Reviewed 238 Thai strings using AI-assisted drafting and selected native Thai terminology review. The maintainer adopted 51 of 64 proposed changes, credited the contribution in the commit, and acknowledged it in the v1.3.1 release notes. [Co-authored commit](https://github.com/Vatthanachai/rusty-explorer/commit/67d60f455585b4336094555d56030531b19ac0ec) · [Release v1.3.1](https://github.com/Vatthanachai/rusty-explorer/releases/tag/v1.3.1)
+
+*Reviewer/co-author contribution, separate from the authored PR count above.*
+
 ### Suflyor · Android
 
 [**PR #174 · Add Thai (th) interface translation**](https://github.com/olerast67/voice-teleprompter-android/pull/174) · **Merged**
