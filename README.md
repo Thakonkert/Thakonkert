@@ -62,15 +62,15 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 I contributed native Thai linguistic judgment and real typing examples, distinguishing `รับ` (receive) from `ลับ` (secret), and identifying the common reversed-mark input `นำ้` for `น้ำ`. The maintainer accepted the findings and reported a search fix planned for the next version. Context-dependent spelling errors such as `ไปใหม` remain out of scope. All 188 tests passed; AI assisted formatting and testing, while the examples and linguistic judgments were mine. [Maintainer feedback](https://github.com/n3k4a-Edu/sameword/pull/46#issuecomment-8219587686)
 
-### The Library We Built · Philosophical text (native Thai reviewer)
+### The Library We Built · Philosophical text (native Thai review / co-author)
 
-[PR #4 · Native reader's review of Thai text](https://github.com/syllik/the-library-we-built/pull/4) · **Merged · Reviewer**
+[PR #4 · Native reader's review of Thai text](https://github.com/syllik/the-library-we-built/pull/4) · **Merged · Co-contributor**
 
-ผมตรวจความหมายเชิงปรัชญาในบทความเกี่ยวกับ AI โดยเทียบกับฉบับภาษาอังกฤษที่ผู้เขียนรับรอง เสนอ 4 จุดเพื่อรักษาความหมายและภาพเปรียบเทียบ เช่น “มีปัญญา” แทน “ฉลาด” และ “ร่วมกันสร้าง” แทน “อยู่ร่วมกัน” ผู้เขียนรับข้อเสนอทั้ง 4 จุดตามถ้อยคำที่เสนอและระบุเครดิตใน PR ที่ Merge แล้ว เป็นการตรวจเฉพาะจุดโดยใช้ AI ช่วยจัดทำข้อเสนอ ไม่ใช่การรับรองคำแปลทั้งบท
+ผมตรวจความหมายเชิงปรัชญาในบทความเกี่ยวกับ AI โดยเทียบกับฉบับภาษาอังกฤษที่ผู้เขียนรับรอง เสนอ 4 จุดเพื่อรักษาความหมายและภาพเปรียบเทียบ เช่น “มีปัญญา” แทน “ฉลาด” และ “ร่วมกันสร้าง” แทน “อยู่ร่วมกัน” ผู้เขียนรับข้อเสนอทั้ง 4 จุดตามถ้อยคำที่เสนอและระบุชื่อเป็นผู้ร่วมเขียนใน commit ที่ Merge แล้ว เป็นการตรวจเฉพาะจุดโดยใช้ AI ช่วยจัดทำข้อเสนอ ไม่ใช่การรับรองคำแปลทั้งบท
 
-Reviewed philosophical nuances in the Thai text against the author-approved English version, including wisdom versus cleverness, preserving the Adam and Eve analogy, building the future together, and the meaning of acting apart. The author adopted all four suggestions verbatim and credited my native Thai review in the merged PR. AI assisted in preparing the feedback; this was a targeted review, not certification of the entire translation. [Original feedback](https://github.com/syllik/the-library-we-built/issues/3#issuecomment-8221433401)
+Reviewed philosophical nuances in the Thai text against the author-approved English version, including wisdom versus cleverness, preserving the Adam and Eve analogy, building the future together, and the meaning of acting apart. The author adopted all four suggestions verbatim and credited me as a co-author in the merged commit. AI assisted in preparing the feedback; this was a targeted review, not certification of the entire translation. [Original feedback](https://github.com/syllik/the-library-we-built/issues/3#issuecomment-8221433401) · [Co-authored merge commit](https://github.com/syllik/the-library-we-built/commit/9f0f43bd9fedb231ae85bba9af917d1e55186112)
 
-*Reviewer contribution, separate from the authored PR count above.*
+*Reviewer/co-author contribution, separate from the authored PR count above.*
 
 ### Easydict · macOS translation app (native Thai review / co-author)
 
