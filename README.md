@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**22 merged localization PRs across 20 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 22 PR ใน 20 โครงการ
+**23 merged localization PRs across 20 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 23 PR ใน 20 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -253,6 +253,12 @@ Added 81 Thai catalog strings across 18 categories, 3 collections, and 7 starter
 เพิ่มภาษาไทยครบ 586 คีย์ รวม 33 คีย์ใหม่หลังปรับตามข้อเสนอของผู้ดูแล ตรวจความครบถ้วนของ Fluent ด้วย Strict i18n QA ผ่าน 586/586 และได้รับตรา Polyglot, Builder และ Scribe จากโครงการ โดยใช้ AI ช่วยร่างและตรวจสอบ ยังไม่ได้ทดสอบ UI บน Windows ด้วยตนเอง
 
 Added Thai localization across all 586 Fluent keys, including 33 new keys after maintainer review. Strict i18n parity passed (586/586). Earned the project’s Polyglot, Builder and Scribe stamps. AI-assisted localization and QA; Windows UI was not personally tested. [Contributor recognition](https://github.com/dcryptoniun/AltairAppStore/pull/141#issuecomment-8257883776)
+
+[PR #164 · docs(i18n): add Thai README](https://github.com/dcryptoniun/AltairAppStore/pull/164) · **Merged**
+
+เพิ่ม README ภาษาไทยพร้อมลิงก์สลับภาษา ผู้ดูแลตรวจยืนยันว่าตัวอย่างโค้ดทั้ง 3 ชุด รูปภาพ 38 รูป และลิงก์ตรงกับต้นฉบับ ได้รับระดับ Navigator จากผลงานที่ Merge แล้ว 3 PR ในโครงการ Altair พร้อมตรา Polyglot และ Scribe โดยใช้ AI ช่วยร่างและตรวจสอบ
+
+Added a Thai README with reciprocal language navigation. The maintainer confirmed parity across all three code blocks, 38 images, and links. Earned Altair's Navigator rank (three merged PRs across the Altair ecosystem) and Polyglot and Scribe stamps. AI-assisted localization and QA. [Contributor recognition](https://github.com/dcryptoniun/AltairAppStore/pull/164#issuecomment-8261083915)
 
 ### mobile-agent-testers · Mobile testing agents
 
