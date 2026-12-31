@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**23 merged localization PRs across 20 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 23 PR ใน 20 โครงการ
+**24 merged localization PRs across 21 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 24 PR ใน 21 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -275,6 +275,14 @@ Added Thai README, configuration, examples and FAQ pages, plus Thai links in 76 
 เพิ่มภาษาไทยใน Telegram Bot และ CLI ครบ 727 คีย์ แปล 704 ข้อความ คงค่าเทคนิคและรูปแบบเดิม 23 รายการ ตรวจ placeholder และชุดทดสอบผ่าน 4,102 รายการ (ข้าม 29) โดยใช้ AI ช่วยร่างและทดสอบ ยังไม่ได้ทดสอบ UI ของ Telegram Bot จริง
 
 Added Thai support across all 727 localization keys, translating 704 and intentionally preserving 23 technical or formatting values. Build, lint, typecheck and automated tests passed (4,102 passed, 29 skipped). AI-assisted localization and QA; live Telegram UI was not tested.
+
+### nanoMMO · Open-source MMORPG
+
+[PR #344 · Add initial Thai translation for menus and settings](https://github.com/nanoMMO/nanoMMO/pull/344) · **Merged**
+
+เพิ่มคำแปลเบื้องต้นสำหรับเมนูและการตั้งค่า ผู้ดูแลนำภาษาไทยเข้าสู่รายการภาษาของเกม เพิ่มฟอนต์และปรับตำแหน่งวรรณยุกต์ และระบุชื่อผมในรายชื่อ Contributors พร้อมแจ้งว่าจะเพิ่มเครดิตในเกมรุ่นถัดไป ปัจจุบันผู้ดูแลรายงานว่าแปลแล้ว 114 จาก 1,536 ข้อความ โดยใช้ AI ช่วยร่างและตรวจไฟล์ ยังไม่ได้ทดสอบหน้าจอเกมด้วยตนเอง
+
+Contributed initial Thai menu and settings translations. The maintainer enabled Thai in the language list, added font support and adjusted tone-mark positioning. Credited in the README contributors list, with in-game credits planned for the next version. The maintainer reports 114 of 1,536 strings translated. AI-assisted localization and file QA; game UI not personally tested. [Maintainer update](https://github.com/nanoMMO/nanoMMO/pull/344#issuecomment-8262317539)
 
 ---
 
