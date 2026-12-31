@@ -70,6 +70,12 @@ I contributed native Thai linguistic judgment and real typing examples, distingu
 
 Reviewed philosophical nuances in the Thai text against the author-approved English version, including wisdom versus cleverness, preserving the Adam and Eve analogy, building the future together, and the meaning of acting apart. The author adopted all four suggestions verbatim and credited me as a co-author in the merged commit. AI assisted in preparing the feedback; this was a targeted review, not certification of the entire translation. [Original feedback](https://github.com/syllik/the-library-we-built/issues/3#issuecomment-8221433401) · [Co-authored merge commit](https://github.com/syllik/the-library-we-built/commit/9f0f43bd9fedb231ae85bba9af917d1e55186112)
 
+[PR #6 · Full native Thai text review](https://github.com/syllik/the-library-we-built/pull/6) · **Merged · Reviewer contribution**
+
+ตรวจบทความภาษาไทยทั้งบทเพิ่มเติม ผู้เขียนนำข้อเสนออีก 3 จุดไปใช้ตรงตามที่เสนอ ได้แก่ หมอผี ผู้ทำนาย และภาพเปรียบเทียบไฟที่เผาบ้านจนวอด พร้อมนำข้อความแจ้งว่าแปลโดยเครื่องและยังไม่ได้ตรวจโดยเจ้าของภาษาออกจากฉบับไทย โครงการยืนยันการตรวจและปิด Issue #13 แล้ว
+
+In a second, full-text native review, I proposed three additional changes covering shamans, seers, and the metaphor of fire burning a house down. The author adopted all three verbatim in PR #6 and removed the unreviewed machine-translation notice from the Thai edition. [Review feedback](https://github.com/syllik/the-library-we-built/issues/3#issuecomment-8241988752) · [Completed Thai review issue](https://github.com/syllik/the-library-we-built/issues/13).
+
 *Reviewer/co-author contribution, separate from the authored PR count above.*
 
 ### Easydict · macOS translation app (native Thai review / co-author)
