@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**25 merged localization PRs across 22 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 25 PR ใน 22 โครงการ
+**26 merged localization PRs across 22 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 26 PR ใน 22 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -293,6 +293,12 @@ Added Thai support across all 727 localization keys, translating 704 and intenti
 เพิ่มคำแปลเบื้องต้นสำหรับเมนูและการตั้งค่า ผู้ดูแลนำภาษาไทยเข้าสู่รายการภาษาของเกม เพิ่มฟอนต์และปรับตำแหน่งวรรณยุกต์ และระบุชื่อผมในรายชื่อ Contributors พร้อมแจ้งว่าจะเพิ่มเครดิตในเกมรุ่นถัดไป ปัจจุบันผู้ดูแลรายงานว่าแปลแล้ว 114 จาก 1,536 ข้อความ โดยใช้ AI ช่วยร่างและตรวจไฟล์ ยังไม่ได้ทดสอบหน้าจอเกมด้วยตนเอง
 
 Contributed initial Thai menu and settings translations. The maintainer enabled Thai in the language list, added font support and adjusted tone-mark positioning. Credited in the README contributors list, with in-game credits planned for the next version. The maintainer reports 114 of 1,536 strings translated. AI-assisted localization and file QA; game UI not personally tested. [Maintainer update](https://github.com/nanoMMO/nanoMMO/pull/344#issuecomment-8262317539)
+
+[PR #669 · Extend Thai localization for social, party and guild UI](https://github.com/nanoMMO/nanoMMO/pull/669) · **Merged**
+
+เพิ่มคำแปล 60 ข้อความในระบบเพื่อน ปาร์ตี้ และกิลด์ ตรวจไฟล์ PO และ placeholder ผ่าน ผู้ดูแลยืนยันว่าตรวจการแสดงผลภาษาไทยบนจอเดสก์ท็อปและมือถือแล้ว โดยใช้ AI ช่วยร่างและ QA; ยังไม่ได้ทดสอบเกมด้วยตนเอง
+
+Added 60 Thai strings for friends, parties and guilds. PO validation and placeholder checks passed. The maintainer verified Thai rendering at desktop and phone sizes. AI-assisted localization and QA; game UI not personally tested. [Maintainer verification](https://github.com/nanoMMO/nanoMMO/pull/669#issuecomment-8284617396)
 
 ### Clips Kitty · Video editing studio
 
