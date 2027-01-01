@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**24 merged localization PRs across 21 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 24 PR ใน 21 โครงการ
+**25 merged localization PRs across 22 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 25 PR ใน 22 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -293,6 +293,15 @@ Added Thai support across all 727 localization keys, translating 704 and intenti
 เพิ่มคำแปลเบื้องต้นสำหรับเมนูและการตั้งค่า ผู้ดูแลนำภาษาไทยเข้าสู่รายการภาษาของเกม เพิ่มฟอนต์และปรับตำแหน่งวรรณยุกต์ และระบุชื่อผมในรายชื่อ Contributors พร้อมแจ้งว่าจะเพิ่มเครดิตในเกมรุ่นถัดไป ปัจจุบันผู้ดูแลรายงานว่าแปลแล้ว 114 จาก 1,536 ข้อความ โดยใช้ AI ช่วยร่างและตรวจไฟล์ ยังไม่ได้ทดสอบหน้าจอเกมด้วยตนเอง
 
 Contributed initial Thai menu and settings translations. The maintainer enabled Thai in the language list, added font support and adjusted tone-mark positioning. Credited in the README contributors list, with in-game credits planned for the next version. The maintainer reports 114 of 1,536 strings translated. AI-assisted localization and file QA; game UI not personally tested. [Maintainer update](https://github.com/nanoMMO/nanoMMO/pull/344#issuecomment-8262317539)
+
+### Clips Kitty · Video editing studio
+
+[PR #394 · i18n(th): refine Thai UI wording](https://github.com/ColinGPT9/clips-studio/pull/394) · **Merged**
+
+ตรวจข้อความ UI ภาษาไทย 161 รายการ ปรับสำนวน 40 ข้อความเกี่ยวกับคำบรรยาย การตั้งค่า และคำเตือน โดยคงอีก 121 ข้อความไว้ ตรวจคีย์และ placeholder ผ่าน 161/161 โดยใช้ AI ช่วยร่างและ QA; ยังไม่ได้ทดสอบหน้าจอแอปจริง
+
+Reviewed 161 Thai UI strings and refined 40 across captions, settings and warnings, preserving 121 unchanged. Key and placeholder parity passed (161/161). AI-assisted drafting and QA; in-app rendering was not tested.
+
 
 ---
 
