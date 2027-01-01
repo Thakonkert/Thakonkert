@@ -98,6 +98,16 @@ Reviewed 238 Thai strings using AI-assisted drafting and selected native Thai te
 
 *Reviewer/co-author contribution, separate from the authored PR count above.*
 
+### Print-cess · File transfer (native Thai review / co-author)
+
+[Original PR #80 · Thai pairing copy](https://github.com/club-paradiso/print-cess/pull/80) · [PR #86 · Maintainer integration](https://github.com/club-paradiso/print-cess/pull/86) · **Merged · Co-contributor**
+
+ตรวจและปรับข้อความภาษาไทยสำหรับการส่งไฟล์ 13 จุด ให้แยกระหว่างรหัส 4 หลักกับรูปทรงอย่างชัดเจน ผู้ดูแลนำคำแปลทั้ง 13 ข้อไปรวมผ่าน PR #86 และให้เครดิตผู้ร่วมเขียนใน commit โดยใช้ AI ช่วยร่างและตรวจสอบ
+
+Refined 13 Thai file-transfer pairing strings to distinguish the four-digit code from geometric shapes. The maintainer integrated the exact copy through PR #86 with co-author credit. AI-assisted localization and QA. [Co-authored commit](https://github.com/club-paradiso/print-cess/commit/62e78fe65b24dd3a5d65ac89d9c97648445f4866)
+
+*Co-author contribution, separate from the authored PR count above.*
+
 ### Suflyor · Android
 
 [**PR #174 · Add Thai (th) interface translation**](https://github.com/olerast67/voice-teleprompter-android/pull/174) · **Merged**
