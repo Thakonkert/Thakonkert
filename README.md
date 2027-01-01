@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**26 merged localization PRs across 22 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 26 PR ใน 22 โครงการ
+**27 merged localization PRs across 23 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 27 PR ใน 23 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -307,6 +307,15 @@ Added 60 Thai strings for friends, parties and guilds. PO validation and placeho
 ตรวจข้อความ UI ภาษาไทย 161 รายการ ปรับสำนวน 40 ข้อความเกี่ยวกับคำบรรยาย การตั้งค่า และคำเตือน โดยคงอีก 121 ข้อความไว้ ตรวจคีย์และ placeholder ผ่าน 161/161 โดยใช้ AI ช่วยร่างและ QA; ยังไม่ได้ทดสอบหน้าจอแอปจริง
 
 Reviewed 161 Thai UI strings and refined 40 across captions, settings and warnings, preserving 121 unchanged. Key and placeholder parity passed (161/161). AI-assisted drafting and QA; in-app rendering was not tested.
+
+
+### adoptable · Open-source project adoption guide
+
+[PR #72 · docs: add Thai translation of adoption advice](https://github.com/ARUNNS1/adoptable/pull/72) · **Merged**
+
+เพิ่มคู่มือภาษาไทยสำหรับการรับช่วงต่อโครงการโอเพนซอร์ส ครบทั้ง 5 ข้อและลิงก์จาก README โดยใช้ AI ช่วยร่างและตรวจทานโดยเจ้าของภาษา
+
+Added the Thai translation of all five project adoption guidelines and linked it from the README. AI-assisted translation with native Thai review; Markdown structure and link verified.
 
 
 ---
