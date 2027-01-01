@@ -132,6 +132,14 @@ Added Thai localization to this WebGL weather card for Home Assistant.
 
 Native Thai speaker review of all 1,460 UI strings, refining 106 entries for natural phrasing.
 
+[Issue #152 · Thai CodeEditor review](https://github.com/e-xiste/exhaustive-ui/issues/152#issuecomment-8240779916) · **Released in v22.28.0 · Reviewer contribution**
+
+เสนอปรับถ้อยคำ 4 จุด ได้แก่ ข้อความล้วน ตัดบรรทัดอัตโนมัติ ไม่ใช้ข้อเสนอ และ ไม่ได้ใช้ข้อเสนอ ผู้ดูแลนำทั้ง 4 จุดไปใช้ตรงตามที่เสนอและให้เครดิตใน CHANGELOG โดยใช้ AI ช่วยเปรียบเทียบข้อความและตรวจความหมายโดยเจ้าของภาษา ไม่ได้ทดสอบหน้าจอจริงหรือรับรองคำแปลทั้งส่วน
+
+Suggested four Thai CodeEditor wording refinements, all adopted verbatim by the maintainer and credited in the release changelog. AI-assisted comparison and native Thai wording review; no live editor testing or full-section certification. [Maintainer PR #160](https://github.com/e-xiste/exhaustive-ui/pull/160) · [Release v22.28.0](https://github.com/e-xiste/exhaustive-ui/releases/tag/v22.28.0)
+
+*Reviewer contribution, separate from the authored PR count above.*
+
 ### fluxcast · Linux
 
 [PR #236 · Add Thai (th) translation](https://github.com/IlyaP358/fluxcast/pull/236) · Merged
