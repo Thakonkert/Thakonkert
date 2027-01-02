@@ -62,7 +62,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**29 merged localization PRs across 24 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 29 PR ใน 24 โครงการ
+**30 merged localization PRs across 25 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 30 PR ใน 25 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -349,6 +349,15 @@ Added the Thai translation of all five project adoption guidelines and linked it
 ปรับถ้อยคำภาษาไทย 34 รายการสำหรับใบเสร็จ ใบแจ้งหนี้ และใบเสนอราคา โดยคงคีย์ 6,520 รายการและ placeholder เดิม ชุดทดสอบเฉพาะส่วนผ่าน 285 รายการ ผู้ตรวจยืนยันความถูกต้องเชิงโครงสร้างโดยไม่ขอแก้ไขเพิ่มเติม ใช้ AI ช่วยร่างและ QA; ยังไม่ได้ทดสอบหน้าจอจริง เครื่องพิมพ์ หรือชุดทดสอบเต็มทั้งหมด
 
 Refined 34 Thai receipt, invoice and quotation strings while preserving all 6,520 keys and placeholders. Focused tests: 285 passed. Structural review found no changes needed; full rendered UI, printer and full-suite validation were not completed. AI-assisted drafting and native Thai review. [Structural review](https://github.com/Posnic/POS/pull/2278#pullrequestreview-6584710515)
+
+
+### OpenPlaceRules · Rule specification
+
+[PR #72 · Thai translation of the OpenPlaceRules specification](https://github.com/openplacerules/openplacerules.github.io/pull/72) · **Merged**
+
+แปลตัวบทข้อกำหนดทั้ง 12 ส่วนเป็นภาษาไทย โดยรักษาความแตกต่างระหว่างข้ออนุญาต ข้อจำกัด ข้อห้าม และข้อที่ไม่ได้ระบุ ผู้ดูแลตรวจเทียบภาษาอังกฤษแล้วและยืนยันว่าคำแปลเผยแพร่บน main โดยใช้ AI ช่วยร่างและตรวจทานภาษาโดยเจ้าของภาษา
+
+Translated all 12 sections of the specification into Thai, preserving distinctions among allowed, restricted, prohibited, and unspecified activities. The maintainer reviewed the text against the English specification and confirmed the merge to main. AI-assisted drafting and native Thai review. [Thai specification](https://github.com/openplacerules/openplacerules.github.io/blob/main/spec/i18n/SPEC.th.md)
 
 
 ---
