@@ -52,7 +52,7 @@ I contribute to the Thai localization of the CNCF Cloud Native Glossary as a vol
 
 ## 🤝 ผลงานโอเพนซอร์ส · Open source contributions
 
-**28 merged localization PRs across 24 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 28 PR ใน 24 โครงการ
+**29 merged localization PRs across 24 upstream projects** · งานแปลและตรวจภาษาไทยที่ Merge แล้ว 29 PR ใน 24 โครงการ
 
 ### ⭐ Featured · Sameword | Human-led Linguistic QA
 
@@ -238,6 +238,12 @@ Reviewed 222 Thai localization keys, refined interface and help text, and aligne
 
 Added 193 Thai translations for the Home dashboard and shared navigation, retaining English fallback for untranslated strings. The test suite recorded 1,017 passes and 8 skips.
 
+
+[PR #123 · i18n(th): refresh Home, search and setup for v0.8.0](https://github.com/surajverma/homehub/pull/123) · **Merged**
+
+เพิ่มคำแปลไทย 94 ข้อความสำหรับหน้า Home การค้นหา การตั้งค่า และข้อความส่วนกลาง ตรวจคีย์และ placeholder ผ่าน พร้อมชุดทดสอบ i18n 20/20 ผู้ดูแลยืนยันว่าจะรวมในรุ่นถัดไป ใช้ AI ช่วยร่างและ QA โดยเจ้าของภาษาตรวจคำสำคัญ; ยังไม่ได้ทดสอบหน้าจอจริง
+
+Added 94 Thai strings for Home, search, setup, and shared labels. Key and placeholder checks passed; i18n tests: 20/20. The maintainer confirmed inclusion in the next release. AI-assisted drafting and QA, with native Thai review of key wording; visual/device tests were not performed. [Maintainer confirmation](https://github.com/surajverma/homehub/pull/123#issuecomment-8302166252)
 
 ### fpdf2 · Python PDF library
 
