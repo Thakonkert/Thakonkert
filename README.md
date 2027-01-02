@@ -10,6 +10,16 @@ Postman by day · Thai Linux by night
 
 ---
 
+## 🟢 Open to Freelance Work
+
+**Native Thai Localization & Linguistic QA | AI Language Evaluation**
+
+Available for remote freelance projects involving Thai UI localization, linguistic QA, and human review of AI-generated Thai content. AI-assisted workflow with native Thai review, subject to client approval.
+
+Contact me via [LinkedIn](https://www.linkedin.com/in/thakonkert-kongkaen-90a67a268/).
+
+---
+
 ## 🇹🇭 Sawasdee OS
 
 ผมอยากให้คนที่มีคอมเก่าเปิดเครื่องมาแล้วเจอเมนูภาษาไทย พิมพ์ไทยได้ทันที และหาปุ่มต่าง ๆ เจอจากความคุ้นเคยกับ Windows
